@@ -34,3 +34,23 @@ $ git lg
 * fcd74fb (feature-a) Ajouter une ligne dans fichier.txt
 * 7183ef1 Ajouter fichier.txt
 ```
+
+## 8.
+
+```
+Hello, world!
+Hello, World!
+HELLO, WORLD!
+<<<<<<< HEAD
+Hello...
+=======
+Hello???
+>>>>>>> feature-c
+
+```
+
+```
+CONFLICT (content): Merge conflict in src/fichier.txt
+Automatic merge failed; fix conflicts and then commit the result.
+
+```
